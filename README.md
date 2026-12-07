@@ -53,6 +53,7 @@ Hinweise:
 
 - Git Client: **[git](https://gitforwindows.org/)** \[**choco install git.install -y --params="'/GitAndUnixToolsOnPath /WindowsTerminal /NoAutoCrlf'"**\]
 	- ggf. **[TortoiseGit](https://tortoisegit.org/)** \[**choco install tortoisegit**\] | [SourceTree](https://www.sourcetreeapp.com/) \[choco install sourcetree\] | [SmartGit](https://www.syntevo.com/smartgit/) \[choco install smartgit\] | [GitKraken](https://www.gitkraken.com/GitHub-student-developer-pack-bundle) (s. unten)
+	- Für das Mobiltelefon? [glabby](https://play.google.com/store/apps/details?id=it.ksol.glabby)
 - Git Server:
 	- **[Gogs](https://gogs.io/)** \[**choco install gogs**\]: painless self-hosted Git service in go
 	- Weitere Alternativen per Linux oder Docker: [Forgejo](https://forgejo.org/) (community-governed fork of [Gitea](https://about.gitea.com/)) sowie [GitLab CE](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
