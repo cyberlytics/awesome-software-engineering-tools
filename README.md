@@ -162,6 +162,7 @@ Hinweise:
 	- [Appsmith](https://www.appsmith.com/)
 	- [Budibase](https://budibase.com/)
 	- [Foundation](https://get.foundation/)
+	- [ReMynd](https://remyndai.com) - macOS-Desktop-App, die deinem Computer ein lokales fotografisches Gedächtnis für dich und deine KI-Agenten gibt. Erfasst aktive Fenster und transkribiert Audio lokal auf deinem Mac, standardmäßig auf deinem Computer gespeichert.
 - Microsoft RAD-Tools:
 	- Microsoft [Access](https://www.microsoft.com/access)
 	- Microsoft [Power Apps](https://www.microsoft.com/power-platform/products/power-apps)
