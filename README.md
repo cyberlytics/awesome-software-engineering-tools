@@ -44,7 +44,7 @@ Hinweise:
 - [Bonus: Studentisches Start-Up (Software-Entwicklung)](#bonus-studentisches-start-up-software-entwicklung)
 - [Appendix: App Recommendations & Repos](#appendix-app-recommendations--repos)
 - [Appendix: More Free Student Stuff](#appendix-more-free-student-stuff)
-- [Schwesterseiten](#schwesterseiten)
+- [Appendix: Schwesterseiten](#appendix-schwesterseiten)
 - [Footer](#footer)
 
 <!-- tocstop -->
@@ -600,7 +600,7 @@ Bonusliste:
 - [discount-for-student-dev](https://github.com/AchoArnold/discount-for-student-dev)
 - [A-to-Z-Resources-for-Students](https://github.com/dipakkr/A-to-Z-Resources-for-Students)
 
-## Schwesterseiten
+## Appendix: Schwesterseiten
 
 Es gibt von mir weitere Schwesterseiten im Kontext Informatik/KI: [Digitaler Ressourcen-Pool Informatik/KI](https://github.com/cyberlytics/awesome-basics), [Abschlussarbeiten Informatik/KI](https://github.com/cyberlytics/awesome-thesis-tools), [Werkzeuge » Big Data und Cloud Computing für AI](https://github.com/cyberlytics/awesome-bdccai-tools) und [Agentic Engineering](https://github.com/cyberlytics/awesome-6GL).
 
